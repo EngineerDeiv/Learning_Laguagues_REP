@@ -9,13 +9,13 @@
 - [[01-Grammar/Sentence-Structures/Quick Questions|Quick questions]]
 
 ## Vocabulary
-- [[02-Vocabulary/Daily/Common Daily Words|Common daily words]]
-- [[02-Vocabulary/Daily/Feelings and Emotions|Feelings and emotions]]
-- [[02-Vocabulary/Idioms/Idioms|Idioms]]
-- [[02-Vocabulary/Informal/Curse Words|Informal words]]
-- [[02-Vocabulary/Professional/Office Words|Office vocabulary]]
-- [[02-Vocabulary/Professional/Legal Terms|Legal terms]]
-- [[02-Vocabulary/Technical/Technical Terms|Technical terms]]
+- [[Common Daily Words|Common daily words]]
+- [[Feelings and Emotions|Feelings and emotions]]
+- [[Idioms|Idioms]]
+- [[Curse Words|Informal words]]
+- [[Office Words|Office vocabulary]]
+- [[Legal Terms|Legal terms]]
+- [[Technical Terms|Technical terms]]
 
 ## Speaking
 - [[03-Speaking/Clarification/Asking for Clarification|Asking for clarification]]
