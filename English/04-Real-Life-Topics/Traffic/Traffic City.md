@@ -70,3 +70,25 @@
 </tr>
 </table>
 
+## English–Spanish Vocabulary
+
+| English | Spanish |
+| --- | --- |
+| traffic jam | trancón / atasco |
+| rush hour | hora pico |
+| traffic light | semáforo |
+| lane | carril |
+| detour | desvío |
+| road closure | cierre vial |
+| yield | ceder el paso |
+| pull over | orillarse / hacerse a un lado |
+| speed limit | límite de velocidad |
+| stop sign | señal de pare |
+| one-way street | vía de un solo sentido |
+| shoulder | berma |
+| merge | incorporarse al tráfico |
+| change lanes | cambiar de carril |
+| take the next exit | tomar la próxima salida |
+| toll booth | caseta de peaje |
+| tailgate | conducir demasiado cerca del vehículo de adelante |
+| bumper-to-bumper traffic | tráfico con los carros pegados uno tras otro |

@@ -29,7 +29,14 @@
 | without a communication framework to fall back on your mind goes crazy or goes black | Sin un marco de comunicación al que recurrir, la mente se vuelve loca o se queda en blanco. |
 | You got scot-free                                                                    | Saliste impune                                                                              |
 | you're rambling                                                                      | estás divagando                                                                             |
-| Naruto sends a sealed scroll from Konoha to Gaara                                    | Naruto envía un pergamino sellado desde Konoha a Gaara                                      |
+| pollution                                                                            | contaminación                                                                               |
+| anti fairy tale                                                                      | anti-cuento de hadas                                                                        |
+| nastiness                                                                            | maldad                                                                                      |
+| darks                                                                                |                                                                                             |
+| Scissors                                                                             | tijeras                                                                                     |
+| doorknob                                                                             | perilla de purta                                                                            |
+| What do you wear on your feet to walk outside?                                       | tú llevas puesto en los pies                                                                |
+| a research survey published                                                          | una encuesta de investigación publicada                                                     |
 |                                                                                      |                                                                                             |
 
 

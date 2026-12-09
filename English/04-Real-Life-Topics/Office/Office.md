@@ -44,3 +44,26 @@
 | signing in / logging in                                                  | means you’re available                                                               |
 | logging out / signing off                                                | means you’re done and not available                                                  |
 | I am on target                                                           | estoy dentro del objetivo / cumpliendo el plan                                       |
+
+## English–Spanish Vocabulary
+
+| English | Spanish |
+| --- | --- |
+| deadline | fecha límite |
+| meeting agenda | orden del día |
+| meeting minutes | acta de la reunión |
+| follow-up email | correo de seguimiento |
+| shared drive | unidad compartida |
+| handover | entrega de responsabilidades |
+| reschedule a meeting | reprogramar una reunión |
+| keep me posted | mantenme al tanto |
+| workload | carga de trabajo |
+| point of contact | persona de contacto |
+| action item | tarea pendiente |
+| status update | actualización de estado |
+| meeting invite | invitación a una reunión |
+| out of scope | fuera del alcance |
+| take notes | tomar apuntes |
+| push back a deadline | aplazar una fecha límite |
+| wrap up the meeting | dar por terminada la reunión |
+| flag an issue | señalar un problema |
