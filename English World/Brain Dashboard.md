@@ -1,12 +1,12 @@
 # English Learning Dashboard
 
 ## Grammar
-- [[01-Grammar/Verbs/Regular Verbs|Regular verbs]]
-- [[01-Grammar/Verbs/Irregular Verbs|Irregular verbs]]
-- [[01-Grammar/Verbs/Phrasal Verbs|Phrasal verbs]]
-- [[01-Grammar/Modal-Verbs/Modal Verbs|Modal verbs]]
-- [[01-Grammar/Connectors/Grammatical Connectors|Grammatical connectors]]
-- [[01-Grammar/Sentence-Structures/Quick Questions|Quick questions]]
+- [[Regular Verbs|Regular verbs]]
+- [[Irregular Verbs|Irregular verbs]]
+- [[Phrasal Verbs|Phrasal verbs]]
+- [[Modal Verbs|Modal verbs]]
+- [[Grammatical Connectors|Grammatical connectors]]
+- [[Quick Questions|Quick questions]]
 
 ## Vocabulary
 - [[Common Daily Words|Common daily words]]
@@ -18,22 +18,22 @@
 - [[Technical Terms|Technical terms]]
 
 ## Speaking
-- [[03-Speaking/Clarification/Asking for Clarification|Asking for clarification]]
-- [[03-Speaking/Incident-Calls/During Incident Calls|Incident calls]]
-- [[03-Speaking/Polite-Requests/Polite Requests and Questions|Polite requests]]
-- [[03-Speaking/Shift-Communication/Beginning or Ending Shift|Beginning or ending shifts]]
-- [[03-Speaking/Unprepared-Speaking/Frameworks and Tricks|Speaking frameworks]]
+- [[Asking for Clarification|Asking for clarification]]
+- [[During Incident Calls|Incident calls]]
+- [[Polite Requests and Questions|Polite requests]]
+- [[Beginning or Ending Shift|Beginning or ending shifts]]
+- [[Frameworks and Tricks|Speaking frameworks]]
 
 ## Real-Life Topics
-- [[04-Real-Life-Topics/Gym/Gym Phrases|Gym]]
-- [[04-Real-Life-Topics/House/Parts of the House|House]]
-- [[04-Real-Life-Topics/Traffic/Traffic City|Traffic]]
-- [[04-Real-Life-Topics/Mathematics-Numbers/Lessons|Mathematics and numbers]]
-- [[04-Real-Life-Topics/Salary-Money/Contract Terminologies|Salary and money]]
-- [[04-Real-Life-Topics/Nature/Land Forms and Nature|Land forms and nature]]
+- [[Gym Phrases|Gym]]
+- [[Parts of the House|House]]
+- [[Traffic City|Traffic]]
+- [[Lessons|Mathematics and numbers]]
+- [[Contract Terminologies|Salary and money]]
+- [[Land Forms and Nature|Land forms and nature]]
 
 ## Practice and Resources
-- [[05-Practice/README|Practice]]
-- [[06-Resources/Learning Links|Learning links]]
-- [[06-Resources/Obsidian Guide|Obsidian guide]]
+- [[05_Languages/English World/05-Practice/README|Practice]]
+- [[Learning Links|Learning links]]
+- [[Obsidian Guide|Obsidian guide]]
 - [[Inbox/Unknown Words|Unknown words]]
