@@ -37,6 +37,9 @@
 | doorknob                                                                             | perilla de purta                                                                            |
 | What do you wear on your feet to walk outside?                                       | tú llevas puesto en los pies                                                                |
 | a research survey published                                                          | una encuesta de investigación publicada                                                     |
+| The backbone of networking                                                           |                                                                                             |
+|                                                                                      |                                                                                             |
+|                                                                                      |                                                                                             |
 |                                                                                      |                                                                                             |
 
 
